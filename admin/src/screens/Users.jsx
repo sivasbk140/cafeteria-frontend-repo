@@ -30,7 +30,6 @@ export default function Users() {
     <div className="p-3">
       <h4 className="fw-bold mb-3">Users</h4>
 
-      {/* 🔍 Filter */}
       <div className="d-flex gap-2 mb-3">
         <input
           type="number"

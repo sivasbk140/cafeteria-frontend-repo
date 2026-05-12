@@ -1,22 +1,34 @@
-import "react";
 import { NavLink } from "react-router-dom";
+import lightLogo from "../assets/badge.png";
+import darkLogo from "../assets/night badge.png";
 import { useTheme } from "../lib/ThemeContext";
 
 function SideBar() {
-  useTheme();
+  const { theme } = useTheme();
+  const logo = theme === "dark" ? darkLogo : lightLogo;
 
   return (
-    <div
-      className="bg-body-secondary vh-100 d-flex flex-column"
-      style={{ width: "250px" }}
-    >
-      {/* Logo */}
-      <div className="d-flex align-items-center justify-content-center p-4">
-        <i className="bi bi-shop fs-2 me-2 text-primary"></i>
-        <span className="fs-4 fw-bold">Cloud Kitchen</span>
-      </div>
+      <div
+          className="bg-body-secondary vh-100 d-flex flex-column"
+          style={{ width: "250px" }}
+      >
+        {/* Logo */}
+        <div className="d-flex align-items-center justify-content-center ">
+          <img
+              className="logo"
+              src={logo}
+              alt="logo"
+              style={{
+                width: "100%",
+                height: "auto",
+                objectFit: "contain",
+                display: "block",
+              }}
+          />
+        </div>
 
-      {/* Dashboard */}
+
+        {/* Dashboard */}
       <NavLink
         to="/dashboard"
         className="sidebar-link p-4 fw-semibold d-block bg-secondary-subtle"
