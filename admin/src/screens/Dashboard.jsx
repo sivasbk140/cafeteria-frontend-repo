@@ -8,8 +8,13 @@ function Dashboard() {
         className="bi bi-cone-striped text-warning mb-3"
         style={{ fontSize: "5rem" }}
       ></i>
-      <h2 className="fw-bold mb-2">Page is under construction</h2>
-      <p className="text-muted mb-0">
+      <h2
+        className="fw-bold mb-2"
+        style={{ color: "var(--bs-emphasis-color)" }}
+      >
+        Page is under construction
+      </h2>
+      <p className="mb-0" style={{ color: "var(--bs-secondary-color)" }}>
         We're working on it. Please check back soon.
       </p>
     </div>

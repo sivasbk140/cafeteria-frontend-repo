@@ -1,4 +1,5 @@
 import "react";
+import { Link } from "react-router-dom";
 import { useTheme } from "../lib/ThemeContext";
 
 function NavBar() {
@@ -44,9 +45,14 @@ function NavBar() {
           </span>
         </button>
 
-        <button className="btn btn-outline-secondary rounded-circle">
+        <Link
+          to="/profile"
+          className="btn btn-outline-secondary rounded-circle"
+          title="Profile"
+          aria-label="Profile"
+        >
           <i className="bi bi-person-circle"></i>
-        </button>
+        </Link>
       </div>
     </div>
   );

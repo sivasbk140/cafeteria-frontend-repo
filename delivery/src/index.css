@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.auth-logo {
+  max-width: 170px;
+}
+
+.sidebar-item {
+  color: inherit;
+  border-radius: 8px;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.sidebar-item:hover,
+.sidebar-item.active {
+  background-color: #e9ecef;
+  color: #0d6efd;
+  transform: translateX(4px);
+}

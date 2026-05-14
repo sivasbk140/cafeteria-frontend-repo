@@ -14,7 +14,7 @@ function CartPanel() {
       style={{ width: "300px" }}
     >
       <div className="p-3 border-bottom">
-        <h6 className="m-0 fw-bold">Your Order ({cartCount})</h6>
+        <h6 className="m-0 fw-bold">My Cart ({cartCount})</h6>
       </div>
 
       <div className="flex-grow-1 overflow-auto p-3">
@@ -23,9 +23,10 @@ function CartPanel() {
             <div className="flex-grow-1">
               <div className="fw-semibold small">{item.name}</div>
               <div className="text-muted small">₹{item.price.toFixed(2)}</div>
-              {item.maxQuantity != null && item.quantity >= item.maxQuantity && (
-                <div className="text-warning small">Stock limit reached</div>
-              )}
+              {item.maxQuantity != null &&
+                item.quantity >= item.maxQuantity && (
+                  <div className="text-warning small">Stock limit reached</div>
+                )}
               <div className="d-flex align-items-center gap-2 mt-1">
                 <button
                   className="btn btn-sm btn-outline-secondary py-0 px-2"
@@ -38,7 +39,8 @@ function CartPanel() {
                   className="btn btn-sm btn-outline-secondary py-0 px-2"
                   onClick={() => updateQuantity(item.id, 1)}
                   disabled={
-                    item.maxQuantity != null && item.quantity >= item.maxQuantity
+                    item.maxQuantity != null &&
+                    item.quantity >= item.maxQuantity
                   }
                 >
                   +
